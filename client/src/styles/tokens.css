@@ -1,0 +1,80 @@
+/* =========================================================================
+   Faísca — tokens
+   Palco violeta profundo, luz de refletor, acento chartreuse.
+   As quatro cores de resposta são reconhecíveis de longe, mas com paleta
+   própria (coral, azul elétrico, âmbar, jade) e cantos cortados.
+   ========================================================================= */
+
+:root {
+  color-scheme: dark;
+
+  /* Palco */
+  --stage: #1b1140;
+  --stage-deep: #100828;
+  --stage-lift: #2a1a63;
+  --panel: rgba(42, 26, 99, 0.66);
+  --panel-solid: #2a1a63;
+  --panel-raised: #35207c;
+  --line: rgba(186, 163, 255, 0.16);
+  --line-strong: rgba(186, 163, 255, 0.34);
+
+  /* Tinta */
+  --ink: #f4f0ff;
+  --ink-dim: #c1b5ea;
+  --ink-faint: #8d7dc6;
+
+  /* Acentos */
+  --spark: #cbf248;
+  --spark-deep: #a9d21e;
+  --spark-ink: #1b1140;
+  --magenta: #ff4f9a;
+  --cyan: #47e0d6;
+  --amber: #f5b82e;
+
+  /* Respostas */
+  --ans-1: #e8455f;
+  --ans-2: #3b72f0;
+  --ans-3: #f5b82e;
+  --ans-4: #17a37a;
+  --ans-5: #9b5de5;
+  --ans-6: #00a9c4;
+  --ans-1-lift: #f2607a;
+  --ans-2-lift: #5b8bf5;
+  --ans-3-lift: #ffc94f;
+  --ans-4-lift: #2cbf92;
+
+  /* Papel (editor e leitura) */
+  --paper: #f5f1e8;
+  --paper-2: #ebe5d7;
+  --paper-ink: #241546;
+  --paper-dim: #6a5e8c;
+
+  /* Tipografia */
+  --font-display: 'Bricolage Grotesque', 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Chivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Formas */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 26px;
+  --cut: 18px;
+  --cut-lg: 34px;
+
+  --shadow-lift: 0 22px 46px -26px rgba(6, 2, 20, 0.95);
+  --shadow-deep: 0 34px 70px -30px rgba(6, 2, 20, 1);
+  --ease: cubic-bezier(0.2, 0.8, 0.25, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shell: 1180px;
+  --gutter: clamp(16px, 4vw, 40px);
+}
+
+[data-colorblind='true'] {
+  --ans-1: #b5324a;
+  --ans-2: #2c56b8;
+  --ans-3: #a8761a;
+  --ans-4: #0f7a58;
+  --ans-5: #6d3cb8;
+  --ans-6: #00778a;
+}
