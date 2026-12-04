@@ -1,0 +1,15 @@
+# Back4App Container Configuration
+version: '1.0'
+app:
+  name: faisca-quiz
+  type: container
+  runtime: docker
+  dockerfile: Dockerfile
+  port: 3001
+  env:
+    - name: PORT
+      value: "3001"
+    - name: NODE_ENV
+      value: production
+  plan: free
+  branch: main
