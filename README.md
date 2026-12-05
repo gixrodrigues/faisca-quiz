@@ -128,29 +128,38 @@ PORT=3001 npm run start   # muda a porta do servidor (padrão 3001)
 
 O frontend é deployado automaticamente no Firebase Hosting a cada push na branch `main` via GitHub Actions.
 
-1. Crie um projeto no [Firebase Console](https://console.firebase.google.com/)
+1. Crie um projeto no [Firebase Console](https://console.firebase.google.com/) com o nome `mapara-quiz`
 2. Ative o **Hosting** no projeto
 3. No GitHub, vá em **Settings → Secrets and variables → Actions** e adicione:
    - `FIREBASE_TOKEN`: token do Firebase CLI (`firebase login:ci`)
-   - `VITE_API_URL`: URL do backend no Zeabur (ex.: `https://mapara-quiz.zeabur.app`)
+   - `VITE_API_URL`: URL do backend no Northflank (ex.: `https://mapara-quiz-backend-xxxx.northflank.app`)
    - `VITE_SOCKET_URL`: mesma URL do backend
 4. O workflow em `.github/workflows/firebase-hosting-merge.yml` fará o deploy automático
 
 O frontend ficará disponível em: `https://mapara-quiz.web.app` (domínio gratuito do Firebase)
 
-### Backend — Zeabur (gratuito)
+### Backend — Northflank (gratuito)
 
-O backend (API + Socket.IO + servir o frontend buildado) roda no Zeabur.
+O backend (API + Socket.IO + servir o frontend buildado) roda no Northflank.
 
-1. Crie uma conta no [Zeabur](https://zeabur.com/)
-2. Conecte seu repositório GitHub
-3. Crie um novo serviço **Node.js**
-4. O arquivo `zeabur.yaml` na raiz configura tudo automaticamente
-5. O Zeabur fará o build e deploy a cada push na `main`
+1. Crie uma conta no [Northflank](https://northflank.com/)
+2. Crie um novo **Project** chamado `mapara-quiz`
+3. Dentro do projeto, crie um novo **Service** → **Build Service** → **Dockerfile**
+   - Conecte seu repositório GitHub (`gixrodrigues/faisca-quiz` ou `mapara-quiz`)
+   - Branch: `main`
+   - Dockerfile path: `Dockerfile`
+   - Build context: `.` (raiz)
+4. Configure o serviço:
+   - **Port**: `3001` (HTTP)
+   - **Health Check**: `/api/health` na porta 3001
+   - **Environment Variables**:
+     - `NODE_ENV=production`
+     - `PORT=3001`
+5. O Northflank fará o build e deploy a cada push na `main`
 
-O backend ficará disponível em: `https://mapara-quiz.zeabur.app` (domínio gratuito do Zeabur)
+O backend ficará disponível em: `https://mapara-quiz-backend-<id>.northflank.app` (domínio gratuito do Northflank)
 
-> **Nota:** O `zeabur.yaml` já configura o build (`npm ci && npm run build`) e o start (`npm run start`), que serve o frontend buildado (`client/dist`) junto com a API na mesma porta.
+> **Nota:** O `Dockerfile` na raiz já configura o build multi-stage (`npm ci --workspaces` + `npm run build`) e o start (`npm run start`), que serve o frontend buildado (`client/dist`) junto com a API na mesma porta. O arquivo `northflank.yaml` documenta a configuração.
 
 ## Licença
 
