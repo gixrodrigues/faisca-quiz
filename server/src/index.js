@@ -58,5 +58,5 @@ const io = new Server(server, {
 attachSocket(io)
 
 server.listen(PORT, () => {
-  console.log(`🔌 Faísca — API e salas em http://localhost:${PORT}`)
+  console.log(`🔌 Mapara — API e salas em http://localhost:${PORT}`)
 })

@@ -16,7 +16,7 @@ const STEPS = [
   },
   {
     title: 'Abra a sala',
-    body: 'O Faísca gera um código de cinco caracteres. Quem digitar o código entra na partida direto no celular, sem instalar nada.'
+    body: 'O Mapara gera um código de cinco caracteres. Quem digitar o código entra na partida direto no celular, sem instalar nada.'
   },
   {
     title: 'Jogue e reveja',

@@ -106,7 +106,7 @@ export default function HostLobby({ state, room }) {
             <div className="empty-state" style={{ padding: '28px 10px' }}>
               <div className="empty-state__emoji">📱</div>
               <p>
-                Abra o Faísca no celular, entre em <strong>Entrar com código</strong> e digite{' '}
+                Abra o Mapara no celular, entre em <strong>Entrar com código</strong> e digite{' '}
                 <strong>{state.code}</strong>.
               </p>
             </div>

@@ -1,8 +1,8 @@
 const KEYS = {
-  playerName: 'faisca:nome',
-  hostCodes: 'faisca:salas',
-  customQuizzes: 'faisca:quizzes',
-  prefs: 'faisca:prefs'
+  playerName: 'mapara:nome',
+  hostCodes: 'mapara:salas',
+  customQuizzes: 'mapara:quizzes',
+  prefs: 'mapara:prefs'
 }
 
 function safeParse(raw, fallback) {

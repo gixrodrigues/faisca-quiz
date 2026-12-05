@@ -129,7 +129,7 @@ export default function Room({ role }) {
               <span className="brand__bolt" aria-hidden="true">
                 ⚡
               </span>
-              Faísca
+              Mapara
             </Link>
             <span className="tag">Sala {state.code}</span>
             {role === 'host' && <span className="tag tag--mine">Apresentador</span>}

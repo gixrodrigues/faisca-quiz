@@ -1,8 +1,8 @@
 {
-  "name": "faisca-quiz",
+  "name": "mapara-quiz",
   "version": "1.0.0",
   "private": true,
-  "description": "Faísca — quiz ao vivo com salas reais, multiplayer em tempo real.",
+  "description": "Mapara — quiz ao vivo com salas reais, multiplayer em tempo real.",
   "type": "module",
   "workspaces": [
     "server",

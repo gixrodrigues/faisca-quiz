@@ -13,7 +13,7 @@ export default function TopBar() {
             <span className="brand__bolt" aria-hidden="true">
               ⚡
             </span>
-            Faísca
+            Mapara
           </Link>
 
           <nav className="topbar__nav" aria-label="Navegação principal">
